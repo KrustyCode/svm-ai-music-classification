@@ -1,0 +1,3 @@
+# Installs everything (model development + backend).
+-r requirements/dev.txt
+-r requirements/backend.txt

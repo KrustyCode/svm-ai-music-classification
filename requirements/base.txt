@@ -1,0 +1,9 @@
+# Shared core: what config.py, data_loader.py, preprocessing.py,
+# feature_extraction.py, audio_pipeline.py and model.py need.
+numpy==2.2.6
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.13.1
+pandas==3.0.3
+scikit-learn==1.8.0
+tqdm==4.70.1
